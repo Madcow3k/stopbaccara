@@ -8,15 +8,17 @@
     // CONFIG - Update these when things change
     // =========================================================================
 
-    var LAST_UPDATED = 'November 3, 2026';
+    var LAST_UPDATED = 'December 1, 2026';
 
     var BANNER_HTML =
         '&#x1F4CC; <strong>October 27: Glendale City Council approved annexation and rezoning 6-1.</strong> ' +
-        'The rezoning is subject to referendum by Glendale voters within 30 days. City says construction is expected to begin in December. ' +
-        'MCAQD air permit and EPA review remain pending. ' +
+        'The 30-day annexation period under A.R.S. 9-471 ended November 26. City says construction is expected to begin in December. ' +
+        'The county is treating the power plant and the data center as one emissions source for now. ' +
         '<a href="index.html#news">Read the latest.</a>';
 
     var KEY_DATES_HTML =
+        '<span style="color: var(--red-danger);">&#x1F534; November 26, 2026:</span> 30-day annexation period under A.R.S. 9-471 ended<br><br>' +
+        '<span style="color: var(--orange-warning);">&#x26A1; October 30, 2026:</span> Arizona Republic reports the county is treating the power plant and data center as one emissions source for now<br><br>' +
         '<span style="color: var(--red-danger);">&#x1F534; October 27, 2026:</span> Glendale City Council approved annexation and rezoning (AN-273 / ZON26-05) 6-1<br><br>' +
         '<span style="color: var(--orange-warning);">&#x26A1; October 9, 2026:</span> AG Mayes asks Corporation Commission to investigate APS large-user cost shift<br><br>' +
         '<span style="color: var(--red-danger);">&#x1F534; September 30, 2026:</span> SoftBank completes acquisition of DigitalBridge after CFIUS clearance (Sept 22)<br><br>' +
@@ -28,12 +30,12 @@
         '<span style="color: var(--success-green);">&#x2705; August 5, 2026:</span> Tucson adopts strict data center zoning (6-1 vote)<br><br>' +
         '<span style="color: var(--success-green);">&#x2705; July 1, 2026:</span> Data center tax moratorium in effect (signed June 13)<br><br>' +
         '<span style="color: var(--red-danger);">May 6, 2026:</span> Board of Supervisors approved MCP 4-1, subject to conditions a&ndash;p<br><br>' +
-        '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> MCAQD final air permit and EPA Region 9 review<br><br>' +
-        '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> Referendum window on the Glendale rezoning (30 days from ordinance availability, A.R.S. 19-142); annexation final 30 days after adoption<br><br>' +
-        '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> Site plan review moves to Glendale once annexation is final (county Plan of Development gate closes under condition (f))<br><br>' +
+        '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> MCAQD decisions on the Eagle data center permit application and the single-source question; EPA Region 9 review<br><br>' +
+        '<span style="color: var(--orange-warning);">&#x23F3; Unconfirmed:</span> Whether a referendum petition was filed against the Glendale rezoning (A.R.S. 19-142); the Glendale City Clerk holds that record<br><br>' +
+        '<span style="color: var(--orange-warning);">&#x23F3; Next:</span> Site plan review at Glendale (county Plan of Development gate closes under condition (f) on effective annexation)<br><br>' +
         '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> DoD Siting Clearinghouse and FAA reviews; ArcLight acquisition CFIUS clearance';
 
-    var FOOTER_TAGLINE = 'Glendale City Council approved annexation and rezoning for Project Eagle and Project Baccara 6-1 on October 27, 2026. The rezoning is subject to referendum by Glendale voters within 30 days. AG Mayes has called for a statewide pause on new data center approvals and asked regulators to investigate whether APS customers covered large-user costs. SoftBank completed its acquisition of DigitalBridge, Takanock\'s lead backer, on September 30 after CFIUS clearance. Air quality review, EPA review, and federal military and FAA reviews remain pending.';
+    var FOOTER_TAGLINE = 'Glendale City Council approved annexation and rezoning for Project Eagle and Project Baccara 6-1 on October 27, 2026. The 30-day annexation period ended November 26, 2026. AG Mayes has called for a statewide pause on new data center approvals and asked regulators to investigate whether APS customers covered large-user costs. SoftBank completed its acquisition of DigitalBridge, Takanock\'s lead backer, on September 30 after CFIUS clearance. The county air permitting of the data center, EPA review, and federal military and FAA reviews are separate from the annexation.';
 
     // =========================================================================
     // NAV - Main section links + research pages
