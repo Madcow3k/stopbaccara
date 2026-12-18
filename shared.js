@@ -8,11 +8,11 @@
     // CONFIG - Update these when things change
     // =========================================================================
 
-    var LAST_UPDATED = 'December 1, 2026';
+    var LAST_UPDATED = 'December 18, 2026';
 
     var BANNER_HTML =
         '&#x1F4CC; <strong>October 27: Glendale City Council approved annexation and rezoning 6-1.</strong> ' +
-        'The 30-day annexation period under A.R.S. 9-471 ended November 26. City says construction is expected to begin in December. ' +
+        'The 30-day annexation period under A.R.S. 9-471 ended November 26. The city said construction was expected to begin in December; this site has found no public report of a start as of December 18. ' +
         'The county is treating the power plant and the data center as one emissions source for now. ' +
         '<a href="index.html#news">Read the latest.</a>';
 
@@ -32,6 +32,7 @@
         '<span style="color: var(--red-danger);">May 6, 2026:</span> Board of Supervisors approved MCP 4-1, subject to conditions a&ndash;p<br><br>' +
         '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> MCAQD decisions on the Eagle data center permit application and the single-source question; EPA Region 9 review<br><br>' +
         '<span style="color: var(--orange-warning);">&#x23F3; Unconfirmed:</span> Whether a referendum petition was filed against the Glendale rezoning (A.R.S. 19-142); the Glendale City Clerk holds that record<br><br>' +
+        '<span style="color: var(--orange-warning);">&#x23F3; January 11, 2027:</span> Arizona Legislature convenes with Democratic majorities in both chambers; leaders say data centers are on the agenda<br><br>' +
         '<span style="color: var(--orange-warning);">&#x23F3; Next:</span> Site plan review at Glendale (county Plan of Development gate closes under condition (f) on effective annexation)<br><br>' +
         '<span style="color: var(--orange-warning);">&#x23F3; Pending:</span> DoD Siting Clearinghouse and FAA reviews; ArcLight acquisition CFIUS clearance';
 
